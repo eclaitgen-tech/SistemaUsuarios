@@ -1,0 +1,4 @@
+com\mycompany\sistemausuarios\conexion\Conexion.class
+com\mycompany\sistemausuarios\modelo\Cliente.class
+com\mycompany\sistemausuarios\dao\ClienteDAO.class
+com\mycompany\sistemausuarios\SistemaUsuarios.class
